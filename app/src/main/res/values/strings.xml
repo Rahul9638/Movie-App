@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TheMovieApp</string>
+    <string name="movie_api_key">"7b22928cc5cf1ce2f045e9f3b431b02b"</string>
+</resources>
